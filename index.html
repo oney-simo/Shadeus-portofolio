@@ -309,11 +309,11 @@
 .top-photo-slide {
   position: absolute;
   inset: 0;
-  background-size: cover;
+  background-size: contain; /* Changed from cover to contain */
+  background-repeat: no-repeat; /* Prevents repeating */
   background-position: center;
-  opacity: 0;
-  transform: scale(1.04);
-  transition: opacity 1s ease, transform 5s ease;
+  background-color: #080b12; /* Adds a dark background around the image */
+  /* ... */
 }
 
 .top-photo-slide.active {
@@ -600,29 +600,17 @@ main {
      <!-- TOP BACKGROUND SLIDESHOW HERO -->
 <section class="top-photo-hero" id="topPhotoHero">
 
-    <div class="top-photo-slide active"
-         style="background-image: url('W1.webp');"></div>
+ <!-- New Image 1 (TechSkul) -->
+<div class="top-photo-slide active"
+     style="background-image: url('PASTE_CLOUDINARY_LINK_HERE_1');"></div>
 
-    <div class="top-photo-slide"
-         style="background-image: url('W2.webp');"></div>
+<!-- New Image 2 (School MIS) -->
+<div class="top-photo-slide"
+     style="background-image: url('PASTE_CLOUDINARY_LINK_HERE_2');"></div>
 
-    <div class="top-photo-slide"
-         style="background-image: url('W3.webp');"></div>
-
-    <div class="top-photo-slide"
-         style="background-image: url('W4.webp');"></div>
-
-    <div class="top-photo-slide"
-         style="background-image: url('W5.webp');"></div>
-         
-         <div class="top-photo-slide"
-         style="background-image: url('W6.webp');"></div>
-         
-         <div class="top-photo-slide"
-         style="background-image: url('W7.webp');"></div>
-         
-         <div class="top-photo-slide"
-         style="background-image: url('W8.webp');"></div>
+<!-- New Image 3 (Shinyanga Portal) -->
+<div class="top-photo-slide"
+     style="background-image: url('PASTE_CLOUDINARY_LINK_HERE_3');"></div>
 
     <div class="top-photo-overlay"></div>
 
